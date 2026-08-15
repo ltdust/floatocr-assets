@@ -1,0 +1,7 @@
+release/
+*.zip
+*.onnx
+*.bin
+*.part
+.tokens.local
+tmp/
