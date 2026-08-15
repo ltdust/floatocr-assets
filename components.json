@@ -18,8 +18,8 @@
       "sha256": "",
       "installPath": "python312_embed",
       "urls": [
-        "https://github.com/<账号>/floatocr-assets/releases/download/v1.0/ocr_deps-v1.0.zip",
-        "https://gitee.com/<账号>/floatocr-assets/releases/download/v1.0/ocr_deps-v1.0.zip"
+        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/ocr_deps-v1.0.zip",
+        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/ocr_deps-v1.0.zip"
       ]
     },
     {
@@ -29,8 +29,8 @@
       "sha256": "",
       "installPath": "translate_model",
       "urls": [
-        "https://github.com/<账号>/floatocr-assets/releases/download/v1.0/translate_deps-v1.0.zip",
-        "https://gitee.com/<账号>/floatocr-assets/releases/download/v1.0/translate_deps-v1.0.zip"
+        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate_deps-v1.0.zip",
+        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/translate_deps-v1.0.zip"
       ]
     },
     {
@@ -40,8 +40,8 @@
       "sha256": "",
       "installPath": "langpacks/ja",
       "urls": [
-        "https://github.com/<账号>/floatocr-assets/releases/download/v1.0/lang-ja-v1.0.zip",
-        "https://gitee.com/<账号>/floatocr-assets/releases/download/v1.0/lang-ja-v1.0.zip"
+        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/lang-ja-v1.0.zip",
+        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/lang-ja-v1.0.zip"
       ]
     },
     {
@@ -51,8 +51,8 @@
       "sha256": "",
       "installPath": "langpacks/ko",
       "urls": [
-        "https://github.com/<账号>/floatocr-assets/releases/download/v1.0/lang-ko-v1.0.zip",
-        "https://gitee.com/<账号>/floatocr-assets/releases/download/v1.0/lang-ko-v1.0.zip"
+        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/lang-ko-v1.0.zip",
+        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/lang-ko-v1.0.zip"
       ]
     },
     {
@@ -62,8 +62,8 @@
       "sha256": "",
       "installPath": "langpacks/zh-tw",
       "urls": [
-        "https://github.com/<账号>/floatocr-assets/releases/download/v1.0/lang-zh-tw-v1.0.zip",
-        "https://gitee.com/<账号>/floatocr-assets/releases/download/v1.0/lang-zh-tw-v1.0.zip"
+        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/lang-zh-tw-v1.0.zip",
+        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/lang-zh-tw-v1.0.zip"
       ]
     },
     {
@@ -73,8 +73,8 @@
       "sha256": "",
       "installPath": "langpacks/latin",
       "urls": [
-        "https://github.com/<账号>/floatocr-assets/releases/download/v1.0/lang-latin-v1.0.zip",
-        "https://gitee.com/<账号>/floatocr-assets/releases/download/v1.0/lang-latin-v1.0.zip"
+        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/lang-latin-v1.0.zip",
+        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/lang-latin-v1.0.zip"
       ]
     },
     {
@@ -84,8 +84,8 @@
       "sha256": "",
       "installPath": "langpacks/cyrillic",
       "urls": [
-        "https://github.com/<账号>/floatocr-assets/releases/download/v1.0/lang-cyrillic-v1.0.zip",
-        "https://gitee.com/<账号>/floatocr-assets/releases/download/v1.0/lang-cyrillic-v1.0.zip"
+        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/lang-cyrillic-v1.0.zip",
+        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/lang-cyrillic-v1.0.zip"
       ]
     },
     {
@@ -95,8 +95,8 @@
       "sha256": "",
       "installPath": "langpacks/ar",
       "urls": [
-        "https://github.com/<账号>/floatocr-assets/releases/download/v1.0/lang-ar-v1.0.zip",
-        "https://gitee.com/<账号>/floatocr-assets/releases/download/v1.0/lang-ar-v1.0.zip"
+        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/lang-ar-v1.0.zip",
+        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/lang-ar-v1.0.zip"
       ]
     },
     {
@@ -106,8 +106,8 @@
       "sha256": "",
       "installPath": "translate_model/zh-en",
       "urls": [
-        "https://github.com/<账号>/floatocr-assets/releases/download/v1.0/translate-zh-en-fp16-v1.0.zip",
-        "https://gitee.com/<账号>/floatocr-assets/releases/download/v1.0/translate-zh-en-fp16-v1.0.zip"
+        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-zh-en-fp16-v1.0.zip",
+        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/translate-zh-en-fp16-v1.0.zip"
       ]
     },
     {
@@ -117,8 +117,8 @@
       "sha256": "",
       "installPath": "translate_model/en-zh",
       "urls": [
-        "https://github.com/<账号>/floatocr-assets/releases/download/v1.0/translate-en-zh-fp16-v1.0.zip",
-        "https://gitee.com/<账号>/floatocr-assets/releases/download/v1.0/translate-en-zh-fp16-v1.0.zip"
+        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-en-zh-fp16-v1.0.zip",
+        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/translate-en-zh-fp16-v1.0.zip"
       ]
     },
     {
@@ -128,8 +128,8 @@
       "sha256": "",
       "installPath": "translate_model/ja-en",
       "urls": [
-        "https://github.com/<账号>/floatocr-assets/releases/download/v1.0/translate-ja-en-fp16-v1.0.zip",
-        "https://gitee.com/<账号>/floatocr-assets/releases/download/v1.0/translate-ja-en-fp16-v1.0.zip"
+        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-ja-en-fp16-v1.0.zip",
+        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/translate-ja-en-fp16-v1.0.zip"
       ]
     },
     {
@@ -139,8 +139,8 @@
       "sha256": "",
       "installPath": "translate_model/en-ja",
       "urls": [
-        "https://github.com/<账号>/floatocr-assets/releases/download/v1.0/translate-en-ja-fp16-v1.0.zip",
-        "https://gitee.com/<账号>/floatocr-assets/releases/download/v1.0/translate-en-ja-fp16-v1.0.zip"
+        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-en-ja-fp16-v1.0.zip",
+        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/translate-en-ja-fp16-v1.0.zip"
       ]
     },
     {
@@ -150,8 +150,8 @@
       "sha256": "",
       "installPath": "translate_model/ko-en",
       "urls": [
-        "https://github.com/<账号>/floatocr-assets/releases/download/v1.0/translate-ko-en-fp16-v1.0.zip",
-        "https://gitee.com/<账号>/floatocr-assets/releases/download/v1.0/translate-ko-en-fp16-v1.0.zip"
+        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-ko-en-fp16-v1.0.zip",
+        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/translate-ko-en-fp16-v1.0.zip"
       ]
     },
     {
@@ -161,8 +161,8 @@
       "sha256": "",
       "installPath": "translate_model/en-ko",
       "urls": [
-        "https://github.com/<账号>/floatocr-assets/releases/download/v1.0/translate-en-ko-fp16-v1.0.zip",
-        "https://gitee.com/<账号>/floatocr-assets/releases/download/v1.0/translate-en-ko-fp16-v1.0.zip"
+        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-en-ko-fp16-v1.0.zip",
+        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/translate-en-ko-fp16-v1.0.zip"
       ]
     },
     {
@@ -172,8 +172,8 @@
       "sha256": "",
       "installPath": "translate_model/en-fr",
       "urls": [
-        "https://github.com/<账号>/floatocr-assets/releases/download/v1.0/translate-en-fr-fp16-v1.0.zip",
-        "https://gitee.com/<账号>/floatocr-assets/releases/download/v1.0/translate-en-fr-fp16-v1.0.zip"
+        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-en-fr-fp16-v1.0.zip",
+        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/translate-en-fr-fp16-v1.0.zip"
       ]
     },
     {
@@ -183,8 +183,8 @@
       "sha256": "",
       "installPath": "translate_model/fr-en",
       "urls": [
-        "https://github.com/<账号>/floatocr-assets/releases/download/v1.0/translate-fr-en-fp16-v1.0.zip",
-        "https://gitee.com/<账号>/floatocr-assets/releases/download/v1.0/translate-fr-en-fp16-v1.0.zip"
+        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-fr-en-fp16-v1.0.zip",
+        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/translate-fr-en-fp16-v1.0.zip"
       ]
     },
     {
@@ -194,8 +194,8 @@
       "sha256": "",
       "installPath": "translate_model/en-de",
       "urls": [
-        "https://github.com/<账号>/floatocr-assets/releases/download/v1.0/translate-en-de-fp16-v1.0.zip",
-        "https://gitee.com/<账号>/floatocr-assets/releases/download/v1.0/translate-en-de-fp16-v1.0.zip"
+        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-en-de-fp16-v1.0.zip",
+        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/translate-en-de-fp16-v1.0.zip"
       ]
     },
     {
@@ -205,8 +205,8 @@
       "sha256": "",
       "installPath": "translate_model/de-en",
       "urls": [
-        "https://github.com/<账号>/floatocr-assets/releases/download/v1.0/translate-de-en-fp16-v1.0.zip",
-        "https://gitee.com/<账号>/floatocr-assets/releases/download/v1.0/translate-de-en-fp16-v1.0.zip"
+        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-de-en-fp16-v1.0.zip",
+        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/translate-de-en-fp16-v1.0.zip"
       ]
     },
     {
@@ -216,8 +216,8 @@
       "sha256": "",
       "installPath": "translate_model/en-es",
       "urls": [
-        "https://github.com/<账号>/floatocr-assets/releases/download/v1.0/translate-en-es-fp16-v1.0.zip",
-        "https://gitee.com/<账号>/floatocr-assets/releases/download/v1.0/translate-en-es-fp16-v1.0.zip"
+        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-en-es-fp16-v1.0.zip",
+        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/translate-en-es-fp16-v1.0.zip"
       ]
     },
     {
@@ -227,8 +227,8 @@
       "sha256": "",
       "installPath": "translate_model/es-en",
       "urls": [
-        "https://github.com/<账号>/floatocr-assets/releases/download/v1.0/translate-es-en-fp16-v1.0.zip",
-        "https://gitee.com/<账号>/floatocr-assets/releases/download/v1.0/translate-es-en-fp16-v1.0.zip"
+        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-es-en-fp16-v1.0.zip",
+        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/translate-es-en-fp16-v1.0.zip"
       ]
     },
     {
@@ -238,8 +238,8 @@
       "sha256": "",
       "installPath": "translate_model/en-ru",
       "urls": [
-        "https://github.com/<账号>/floatocr-assets/releases/download/v1.0/translate-en-ru-fp16-v1.0.zip",
-        "https://gitee.com/<账号>/floatocr-assets/releases/download/v1.0/translate-en-ru-fp16-v1.0.zip"
+        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-en-ru-fp16-v1.0.zip",
+        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/translate-en-ru-fp16-v1.0.zip"
       ]
     },
     {
@@ -249,8 +249,8 @@
       "sha256": "",
       "installPath": "translate_model/ru-en",
       "urls": [
-        "https://github.com/<账号>/floatocr-assets/releases/download/v1.0/translate-ru-en-fp16-v1.0.zip",
-        "https://gitee.com/<账号>/floatocr-assets/releases/download/v1.0/translate-ru-en-fp16-v1.0.zip"
+        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-ru-en-fp16-v1.0.zip",
+        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/translate-ru-en-fp16-v1.0.zip"
       ]
     }
   ]
