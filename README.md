@@ -11,10 +11,11 @@
 
 | 附件 | 内容 | 大小 |
 |---|---|---|
-| ocr_deps-v1.0.zip | OCR 依赖（rapidocr 1.4.4 + onnxruntime-directml 1.19.2 cp312 + opencv-headless 等） | 约 35MB |
+| ocr_deps-v1.0.zip | OCR 依赖（rapidocr 1.4.4 + onnxruntime-directml 1.19.2 cp312 + opencv-headless 等） | 约 114MB |
 | translate_deps-v1.0.zip | 翻译依赖（ctranslate2 4.5.0、sentencepiece 0.2.0、numpy、pyyaml） | 以打包为准 |
-| lang-ja-v1.0.zip 等 ×6 | 日/韩/繁/拉丁/西里尔/阿识别包 | 各约 15MB |
-| translate-*-fp16-v1.0.zip ×14 | 各直接语对 fp16 模型 | 各约 150MB |
+| lang-ja-v1.0.zip 等 ×6 | 日/韩/繁/拉丁/西里尔/阿识别包 | 各约 7–10MB |
+| translate-*-fp16-v1.0.zip ×12 | 常规直接语对 Marian fp16 模型 | 各约 140MB |
+| translate-m2m100-fp16-v1.0.zip | en-ja / en-ko 共用 M2M-100 418M fp16（Helsinki 对应小模型质量差） | 约 852MB |
 
 嵌入式 Python 3.12.10 embed 直接引用 python.org 官方地址，不占用附件。
 
