@@ -106,17 +106,6 @@
       ]
     },
     {
-      "id": "translate-zh-en-fp16",
-      "name": "中→英 翻译模型 (fp16)",
-      "size": 145180150,
-      "sha256": "4b706708c3c371bbaccdb93def24388affe61d9bb4bb1796763f09883fb99bb8",
-      "installPath": "translate_model/zh-en",
-      "urls": [
-        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-zh-en-fp16-v1.0.zip",
-        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/translate-zh-en-fp16-v1.0.zip"
-      ]
-    },
-    {
       "id": "translate-en-zh-fp16",
       "name": "英→中 翻译模型 (fp16)",
       "size": 145457375,
@@ -125,28 +114,6 @@
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-en-zh-fp16-v1.0.zip",
         "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/translate-en-zh-fp16-v1.0.zip"
-      ]
-    },
-    {
-      "id": "translate-ja-en-fp16",
-      "name": "日→英 翻译模型 (fp16)",
-      "size": 140979119,
-      "sha256": "673f9a2c0f1d5020bb04444fefdb3296aea0ad80635120c47ec3c983b2d30495",
-      "installPath": "translate_model/ja-en",
-      "urls": [
-        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-ja-en-fp16-v1.0.zip",
-        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/translate-ja-en-fp16-v1.0.zip"
-      ]
-    },
-    {
-      "id": "translate-ko-en-fp16",
-      "name": "韩→英 翻译模型 (fp16)",
-      "size": 145111683,
-      "sha256": "9fb014538a95b07c3a9fd9ffca8712e991dc194d4a9def017ec95aede9376c7f",
-      "installPath": "translate_model/ko-en",
-      "urls": [
-        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-ko-en-fp16-v1.0.zip",
-        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/translate-ko-en-fp16-v1.0.zip"
       ]
     },
     {
