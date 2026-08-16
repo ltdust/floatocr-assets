@@ -36,8 +36,9 @@
     {
       "id": "lang-ja",
       "name": "日文识别包",
-      "size": 9053149,
-      "sha256": "752b449c31bb9fa9949bcdb3f814362b7983102471a785a01e2b84cc142c5b35",
+      "size": 9055143,
+      "version": 2,
+      "sha256": "0e50ef158a41ace33daf3022023f000ca17452665002f4acb01bd4d5dd7fc831",
       "installPath": "langpacks/ja",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/lang-ja-v1.0.zip",
@@ -47,8 +48,9 @@
     {
       "id": "lang-ko",
       "name": "韩文识别包",
-      "size": 8960434,
-      "sha256": "bf740e75ea3b2cf97a3c564e5f32b9fce3836d94fc10c7992d343d93aec3fb1d",
+      "size": 22343666,
+      "version": 2,
+      "sha256": "9dab35eaad7dcee01256548c7e1e90d8528af5e6f1dc11f461600981e3c2c2ea",
       "installPath": "langpacks/ko",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/lang-ko-v1.0.zip",
@@ -58,8 +60,9 @@
     {
       "id": "lang-zh-tw",
       "name": "繁体中文识别包",
-      "size": 10135177,
-      "sha256": "aa8ff0cabe5e9c67deffc331487622784c1ea7ef5d6526fb08847f6e3dd9b395",
+      "size": 10140570,
+      "version": 2,
+      "sha256": "895d4f109e25af574bb15fde46de54ad6ed7676a7a302a5b5a42f78940b5a403",
       "installPath": "langpacks/zh-tw",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/lang-zh-tw-v1.0.zip",
@@ -69,8 +72,9 @@
     {
       "id": "lang-latin",
       "name": "拉丁语系识别包",
-      "size": 8093723,
-      "sha256": "231c40e2ce59055c7b93732781cfca248512b20bec153e4ed453286adb5a3546",
+      "size": 8065254,
+      "version": 2,
+      "sha256": "7a6dcc4eb8642bf5405b6398dd1394a7eb06b4c9cf7e456843c083106b7f169b",
       "installPath": "langpacks/latin",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/lang-latin-v1.0.zip",
@@ -80,8 +84,9 @@
     {
       "id": "lang-cyrillic",
       "name": "西里尔语系识别包",
-      "size": 8234448,
-      "sha256": "a8e49bf323f07045b6093ac4ebd2e7868e1b0f958dffa2c1ec0f2af78517e9fb",
+      "size": 8218162,
+      "version": 2,
+      "sha256": "c0e6d27e4c48978c116548ff94e2823d091c1b942eaf0e6e24ec017b3f879c7f",
       "installPath": "langpacks/cyrillic",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/lang-cyrillic-v1.0.zip",
@@ -91,8 +96,9 @@
     {
       "id": "lang-ar",
       "name": "阿拉伯文识别包（预留）",
-      "size": 7130414,
-      "sha256": "f0ac2ae7cff22288dbd5af76fe07268585f0e30c1f3080a2554f0bf3829710c9",
+      "size": 7120156,
+      "version": 2,
+      "sha256": "337a3297a78a55f8c32129915eab50f3cc9a0a6c26b485fcfdc1b72da5f26178",
       "installPath": "langpacks/ar",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/lang-ar-v1.0.zip",
