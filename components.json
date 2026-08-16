@@ -5,7 +5,7 @@
       "id": "python-embed",
       "name": "嵌入式 Python 3.12.10",
       "size": 11133606,
-      "sha256": "",
+      "sha256": "4acbed6dd1c744b0376e3b1cf57ce906f9dc9e95e68824584c8099a63025a3c3",
       "installPath": "python312_embed",
       "urls": [
         "https://www.python.org/ftp/python/3.12.10/python-3.12.10-embed-amd64.zip"
@@ -14,8 +14,8 @@
     {
       "id": "ocr-deps",
       "name": "OCR 依赖（rapidocr+onnxruntime-directml）",
-      "size": 0,
-      "sha256": "",
+      "size": 119472447,
+      "sha256": "676ca237c4d55b3fcadcd56abde71a92470dcca2599fc6d245cb4c4dcf30b6eb",
       "installPath": "python312_embed",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/ocr_deps-v1.0.zip",
@@ -25,8 +25,8 @@
     {
       "id": "translate-deps",
       "name": "翻译依赖（ctranslate2+sentencepiece）",
-      "size": 0,
-      "sha256": "",
+      "size": 33937569,
+      "sha256": "142fa4573976e864cbf8d60c28f18824061a9515bb036e3a5d695ed60b69eca6",
       "installPath": "translate_model",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate_deps-v1.0.zip",
@@ -36,8 +36,8 @@
     {
       "id": "lang-ja",
       "name": "日文识别包",
-      "size": 0,
-      "sha256": "",
+      "size": 9053149,
+      "sha256": "752b449c31bb9fa9949bcdb3f814362b7983102471a785a01e2b84cc142c5b35",
       "installPath": "langpacks/ja",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/lang-ja-v1.0.zip",
@@ -47,8 +47,8 @@
     {
       "id": "lang-ko",
       "name": "韩文识别包",
-      "size": 0,
-      "sha256": "",
+      "size": 8960434,
+      "sha256": "bf740e75ea3b2cf97a3c564e5f32b9fce3836d94fc10c7992d343d93aec3fb1d",
       "installPath": "langpacks/ko",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/lang-ko-v1.0.zip",
@@ -58,8 +58,8 @@
     {
       "id": "lang-zh-tw",
       "name": "繁体中文识别包",
-      "size": 0,
-      "sha256": "",
+      "size": 10135177,
+      "sha256": "aa8ff0cabe5e9c67deffc331487622784c1ea7ef5d6526fb08847f6e3dd9b395",
       "installPath": "langpacks/zh-tw",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/lang-zh-tw-v1.0.zip",
@@ -69,8 +69,8 @@
     {
       "id": "lang-latin",
       "name": "拉丁语系识别包",
-      "size": 0,
-      "sha256": "",
+      "size": 8093723,
+      "sha256": "231c40e2ce59055c7b93732781cfca248512b20bec153e4ed453286adb5a3546",
       "installPath": "langpacks/latin",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/lang-latin-v1.0.zip",
@@ -80,8 +80,8 @@
     {
       "id": "lang-cyrillic",
       "name": "西里尔语系识别包",
-      "size": 0,
-      "sha256": "",
+      "size": 8234448,
+      "sha256": "a8e49bf323f07045b6093ac4ebd2e7868e1b0f958dffa2c1ec0f2af78517e9fb",
       "installPath": "langpacks/cyrillic",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/lang-cyrillic-v1.0.zip",
@@ -91,8 +91,8 @@
     {
       "id": "lang-ar",
       "name": "阿拉伯文识别包（预留）",
-      "size": 0,
-      "sha256": "",
+      "size": 7130414,
+      "sha256": "f0ac2ae7cff22288dbd5af76fe07268585f0e30c1f3080a2554f0bf3829710c9",
       "installPath": "langpacks/ar",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/lang-ar-v1.0.zip",
@@ -102,8 +102,8 @@
     {
       "id": "translate-zh-en-fp16",
       "name": "中→英 翻译模型 (fp16)",
-      "size": 0,
-      "sha256": "",
+      "size": 145180150,
+      "sha256": "4b706708c3c371bbaccdb93def24388affe61d9bb4bb1796763f09883fb99bb8",
       "installPath": "translate_model/zh-en",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-zh-en-fp16-v1.0.zip",
@@ -113,8 +113,8 @@
     {
       "id": "translate-en-zh-fp16",
       "name": "英→中 翻译模型 (fp16)",
-      "size": 0,
-      "sha256": "",
+      "size": 145457375,
+      "sha256": "a6860ca0168e9829a3a92c4d2acfc5782453c8d18b1670191bcfa4641521929c",
       "installPath": "translate_model/en-zh",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-en-zh-fp16-v1.0.zip",
@@ -124,8 +124,8 @@
     {
       "id": "translate-ja-en-fp16",
       "name": "日→英 翻译模型 (fp16)",
-      "size": 0,
-      "sha256": "",
+      "size": 140979119,
+      "sha256": "673f9a2c0f1d5020bb04444fefdb3296aea0ad80635120c47ec3c983b2d30495",
       "installPath": "translate_model/ja-en",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-ja-en-fp16-v1.0.zip",
@@ -133,21 +133,10 @@
       ]
     },
     {
-      "id": "translate-en-ja-fp16",
-      "name": "英→日 翻译模型 (fp16)",
-      "size": 0,
-      "sha256": "",
-      "installPath": "translate_model/en-ja",
-      "urls": [
-        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-en-ja-fp16-v1.0.zip",
-        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/translate-en-ja-fp16-v1.0.zip"
-      ]
-    },
-    {
       "id": "translate-ko-en-fp16",
       "name": "韩→英 翻译模型 (fp16)",
-      "size": 0,
-      "sha256": "",
+      "size": 145111683,
+      "sha256": "9fb014538a95b07c3a9fd9ffca8712e991dc194d4a9def017ec95aede9376c7f",
       "installPath": "translate_model/ko-en",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-ko-en-fp16-v1.0.zip",
@@ -155,21 +144,10 @@
       ]
     },
     {
-      "id": "translate-en-ko-fp16",
-      "name": "英→韩 翻译模型 (fp16)",
-      "size": 0,
-      "sha256": "",
-      "installPath": "translate_model/en-ko",
-      "urls": [
-        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-en-ko-fp16-v1.0.zip",
-        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/translate-en-ko-fp16-v1.0.zip"
-      ]
-    },
-    {
       "id": "translate-en-fr-fp16",
       "name": "英→法 翻译模型 (fp16)",
-      "size": 0,
-      "sha256": "",
+      "size": 139705867,
+      "sha256": "104842afc3c8be9596aaf36c7bfea7e879de1d0d2a95455b9af8c65e255618d7",
       "installPath": "translate_model/en-fr",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-en-fr-fp16-v1.0.zip",
@@ -179,8 +157,8 @@
     {
       "id": "translate-fr-en-fp16",
       "name": "法→英 翻译模型 (fp16)",
-      "size": 0,
-      "sha256": "",
+      "size": 139515777,
+      "sha256": "a49db2fdea06b91999fbb15a54771b43118311c16df21c61be7b8a61bdd1a51e",
       "installPath": "translate_model/fr-en",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-fr-en-fp16-v1.0.zip",
@@ -190,8 +168,8 @@
     {
       "id": "translate-en-de-fp16",
       "name": "英→德 翻译模型 (fp16)",
-      "size": 0,
-      "sha256": "",
+      "size": 137976977,
+      "sha256": "fb380ad8926d6ca91a251a76f7be3af58c70639bc0ac341fbc1ddfe3f506f5f3",
       "installPath": "translate_model/en-de",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-en-de-fp16-v1.0.zip",
@@ -201,8 +179,8 @@
     {
       "id": "translate-de-en-fp16",
       "name": "德→英 翻译模型 (fp16)",
-      "size": 0,
-      "sha256": "",
+      "size": 137881864,
+      "sha256": "d7b765fe4effd549b024e674e7484d0de4a1e1943bf2bc1ebbb53169c707ce7d",
       "installPath": "translate_model/de-en",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-de-en-fp16-v1.0.zip",
@@ -212,8 +190,8 @@
     {
       "id": "translate-en-es-fp16",
       "name": "英→西 翻译模型 (fp16)",
-      "size": 0,
-      "sha256": "",
+      "size": 145079909,
+      "sha256": "9e0b6f09c2d9cf12fbd64273ba44b0183bc3f165311993f7fd09ea3b521a7829",
       "installPath": "translate_model/en-es",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-en-es-fp16-v1.0.zip",
@@ -223,8 +201,8 @@
     {
       "id": "translate-es-en-fp16",
       "name": "西→英 翻译模型 (fp16)",
-      "size": 0,
-      "sha256": "",
+      "size": 144812235,
+      "sha256": "8239bde3060a223a4993599a677f6587f509d69e75a6b1548c463be68769905c",
       "installPath": "translate_model/es-en",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-es-en-fp16-v1.0.zip",
@@ -234,8 +212,8 @@
     {
       "id": "translate-en-ru-fp16",
       "name": "英→俄 翻译模型 (fp16)",
-      "size": 0,
-      "sha256": "",
+      "size": 143084186,
+      "sha256": "ed8de96b0ea461ad2735e53089593df12b7733d42a9750c6d61b3ebbc519ea17",
       "installPath": "translate_model/en-ru",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-en-ru-fp16-v1.0.zip",
@@ -245,12 +223,23 @@
     {
       "id": "translate-ru-en-fp16",
       "name": "俄→英 翻译模型 (fp16)",
-      "size": 0,
-      "sha256": "",
+      "size": 143095300,
+      "sha256": "a6fd2f7b08aea0b5bf4d8fbde23e76feeb228a7721d5e863e41f9257f3fc7bfb",
       "installPath": "translate_model/ru-en",
       "urls": [
         "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-ru-en-fp16-v1.0.zip",
         "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/translate-ru-en-fp16-v1.0.zip"
+      ]
+    },
+    {
+      "id": "translate-m2m100-fp16",
+      "name": "英语→日/韩 翻译模型（M2M-100 fp16，覆盖 en-ja/en-ko）",
+      "size": 893299685,
+      "sha256": "a70998f55cabfdbf172ccf867f45f8a80814e4d82e907501579ff4493cdb12f1",
+      "installPath": "translate_model/m2m100",
+      "urls": [
+        "https://github.com/ltdust/floatocr-assets/releases/download/v1.0/translate-m2m100-fp16-v1.0.zip",
+        "https://gitee.com/ylt-tao/floatocr-assets/releases/download/v1.0/translate-m2m100-fp16-v1.0.zip"
       ]
     }
   ]
